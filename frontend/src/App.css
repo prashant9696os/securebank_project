@@ -1,0 +1,378 @@
+/* =========================
+   GLOBAL RESET
+========================= */
+
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  font-family: Arial, Helvetica, sans-serif;
+  background: #f1f5f9;
+  color: #1e293b;
+}
+
+/* =========================
+   MAIN CONTAINER
+========================= */
+
+.login-container {
+  min-height: 100vh;
+  padding: 30px 15px;
+  background: linear-gradient(135deg, #eef4ff, #f8fafc);
+}
+
+/* =========================
+   MAIN CARD
+========================= */
+
+.login-card {
+  width: 100%;
+  max-width: 1100px;
+  margin: 0 auto;
+  padding: 35px;
+  background: #ffffff;
+  border-radius: 18px;
+  box-shadow: 0 10px 35px rgba(15, 23, 42, 0.12);
+}
+
+/* =========================
+   MAIN HEADER
+========================= */
+
+.login-card h1 {
+  text-align: center;
+  margin-bottom: 8px;
+  color: #1749d1;
+  font-size: 34px;
+  font-weight: 800;
+  letter-spacing: 0.3px;
+}
+
+.subtitle {
+  text-align: center;
+  color: #64748b;
+  margin-bottom: 30px;
+  font-size: 15px;
+}
+
+/* =========================
+   HEADINGS
+========================= */
+
+.login-card h2 {
+  margin-bottom: 20px;
+  color: #0f172a;
+  font-size: 25px;
+}
+
+.login-card h3 {
+  color: #1749d1;
+  font-size: 19px;
+  margin-bottom: 18px;
+}
+
+/* =========================
+   PROFILE / DASHBOARD SECTIONS
+========================= */
+
+.profile-section {
+  margin-top: 22px;
+  padding: 24px;
+  background: #f8fafc;
+  border: 1px solid #e2e8f0;
+  border-radius: 12px;
+  transition: all 0.2s ease;
+}
+
+.profile-section:hover {
+  box-shadow: 0 5px 18px rgba(15, 23, 42, 0.08);
+  transform: translateY(-1px);
+}
+
+.profile-section h3 {
+  padding-bottom: 12px;
+  border-bottom: 1px solid #e2e8f0;
+}
+
+.profile-section p {
+  margin-bottom: 10px;
+  line-height: 1.6;
+  color: #334155;
+}
+
+.profile-section strong {
+  color: #0f172a;
+}
+
+/* =========================
+   FORMS
+========================= */
+
+.login-card form {
+  margin-top: 10px;
+}
+
+.form-group {
+  margin-bottom: 18px;
+}
+
+.form-group label {
+  display: block;
+  margin-bottom: 8px;
+  font-weight: 600;
+  color: #334155;
+}
+
+.form-group input,
+.form-group select {
+  width: 100%;
+  padding: 12px 14px;
+  border: 1px solid #cbd5e1;
+  border-radius: 8px;
+  font-size: 15px;
+  outline: none;
+  background: #ffffff;
+  color: #1e293b;
+  transition: all 0.2s ease;
+}
+
+.form-group input:focus,
+.form-group select:focus {
+  border-color: #2563eb;
+  box-shadow: 0 0 0 3px rgba(37, 99, 235, 0.12);
+}
+
+/* =========================
+   BUTTONS
+========================= */
+
+.login-card button {
+  width: 100%;
+  padding: 13px 16px;
+  margin-top: 5px;
+  border: none;
+  border-radius: 8px;
+  background: #2563eb;
+  color: #ffffff;
+  font-size: 16px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: all 0.2s ease;
+}
+
+.login-card button:hover {
+  background: #1d4ed8;
+  transform: translateY(-1px);
+}
+
+.login-card button:active {
+  transform: translateY(0);
+}
+
+/* =========================
+   TABLE CONTAINER
+========================= */
+
+.profile-section div[style*="overflowX"] {
+  border-radius: 8px;
+}
+
+/* =========================
+   TABLE
+========================= */
+
+.profile-section table {
+  width: 100%;
+  border-collapse: collapse;
+  margin-top: 15px;
+  background: #ffffff;
+  border-radius: 8px;
+  overflow: hidden;
+}
+
+.profile-section th {
+  padding: 13px;
+  background: #1e40af;
+  color: #ffffff;
+  font-size: 14px;
+  font-weight: 600;
+  text-align: left;
+  border: 1px solid #1e40af;
+}
+
+.profile-section td {
+  padding: 12px;
+  color: #334155;
+  font-size: 14px;
+  border: 1px solid #e2e8f0;
+  text-align: left;
+  white-space: nowrap;
+}
+
+.profile-section tbody tr:nth-child(even) {
+  background: #f8fafc;
+}
+
+.profile-section tbody tr:hover {
+  background: #eff6ff;
+}
+
+/* =========================
+   MESSAGES
+========================= */
+
+.profile-section p strong {
+  font-weight: 600;
+}
+
+/* =========================
+   REGISTER / LOGIN LINK
+========================= */
+
+.register-text {
+  text-align: center;
+  margin-top: 22px;
+  color: #64748b;
+  font-size: 14px;
+}
+
+.register-text span {
+  color: #2563eb;
+  cursor: pointer;
+  font-weight: 700;
+  margin-left: 4px;
+}
+
+.register-text span:hover {
+  text-decoration: underline;
+}
+
+/* =========================
+   LOGIN FORM WIDTH
+========================= */
+
+.login-card > form {
+  max-width: 500px;
+  margin-left: auto;
+  margin-right: auto;
+}
+
+/* =========================
+   DASHBOARD WELCOME
+========================= */
+
+.login-card > h2 {
+  margin-top: 10px;
+  padding: 18px;
+  background: #eff6ff;
+  border-left: 5px solid #2563eb;
+  border-radius: 8px;
+}
+
+/* =========================
+   RESPONSIVE TABLE
+========================= */
+
+@media (max-width: 900px) {
+  .login-card {
+    max-width: 100%;
+    padding: 25px;
+  }
+
+  .profile-section {
+    padding: 20px;
+  }
+}
+
+/* =========================
+   TABLET
+========================= */
+
+@media (max-width: 768px) {
+  .login-container {
+    padding: 20px 10px;
+  }
+
+  .login-card {
+    padding: 20px;
+    border-radius: 12px;
+  }
+
+  .login-card h1 {
+    font-size: 29px;
+  }
+
+  .login-card h2 {
+    font-size: 22px;
+  }
+
+  .profile-section {
+    padding: 16px;
+  }
+
+  .profile-section table {
+    font-size: 13px;
+  }
+
+  .profile-section th,
+  .profile-section td {
+    padding: 9px;
+  }
+}
+
+/* =========================
+   MOBILE
+========================= */
+
+@media (max-width: 480px) {
+  .login-container {
+    padding: 12px 6px;
+  }
+
+  .login-card {
+    padding: 16px;
+    border-radius: 10px;
+  }
+
+  .login-card h1 {
+    font-size: 25px;
+  }
+
+  .subtitle {
+    font-size: 13px;
+    margin-bottom: 22px;
+  }
+
+  .login-card h2 {
+    font-size: 20px;
+    padding: 14px;
+  }
+
+  .profile-section {
+    padding: 13px;
+    margin-top: 16px;
+  }
+
+  .profile-section h3 {
+    font-size: 17px;
+  }
+
+  .form-group input,
+  .form-group select {
+    padding: 11px;
+  }
+
+  .login-card button {
+    padding: 12px;
+    font-size: 15px;
+  }
+
+  .profile-section th,
+  .profile-section td {
+    padding: 8px;
+    font-size: 12px;
+  }
+}
